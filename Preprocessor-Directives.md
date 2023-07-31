@@ -1,4 +1,5 @@
 * **ULTIMATEREPLAY_REPLAYIDENTITY_32BIT** - Force the replay system to use 32-bit for replay identity storage (16-bit by default). 
+* **ULTIMATEREPLAY_UNSAFE** - Allow Ultimate Replay to make use of unsafe code for some minor performance optimizations (Must also enable `Allow unsafe code` for `UltimateReplay` assembly definition found in `Assets/Ultimate Replay 3.0/Scripts/Runtime`).
 * **ULTIMATEREPLAY_TRIAL** - Used to impose trial version restrictions. Not recommended for most users.
 * **ULTIMATEREPLAY_DEBUG** - Used to provide additional debug information to help debugging issues with Ultimate Replay. Not recommended for most users.
 * **ULTIMATEREPLAY_DEV** - Used to enable features to aid with development of Ultimate Replay. Not recommended for most users.  <br><br>
