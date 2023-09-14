@@ -1,4 +1,5 @@
-Welcome to the Ultimate-Replay-3.0-Samples wiki!
+Welcome to the Ultimate-Replay-3.0-Samples wiki!  
+Here you can find many useful code examples with additional documentation to help demonstrate how certain features of the replay system can be used.
 
 Upgrading from Ultimate Replay 2.0? Be sure to check out the [migration guide](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/wiki/Migration-Guide-(2.0---3.0))
 
@@ -20,6 +21,8 @@ This section covers the basics to get you quickly up and running with Ultimate R
 
 # Useful Samples
 
+Here you can find some useful examples to cover certain cases that many users may come accross. 
+
 * [Example 1 - Replay End Event](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/01%20Useful%20Samples/Ex01_ReplayEndEvent.md)
 * [Example 2 - Store Custom Metadata](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/01%20Useful%20Samples/Ex02_StoreCustomMetadata.md)
 * [Example 3 - Read Custom Metadata](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/01%20Useful%20Samples/Ex03_ReadCustomMetadata.md)
@@ -28,13 +31,17 @@ This section covers the basics to get you quickly up and running with Ultimate R
 
 # Custom Replay Data
 
+This section contains samples demonstrating how custom data can be recorded and replayed in a variety of ways depending upon the specific purpose.
+
 * [Example 1 - Replay Variables](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/02%20Custom%20Replay%20Data/Ex01_ReplayVariables.md)
 * [Example 2 - Replay Events](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/02%20Custom%20Replay%20Data/Ex02_ReplayEvents.md)
 * [Example 3 - Replay Methods](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/02%20Custom%20Replay%20Data/Ex03_ReplayMethods.md)
 * [Example 4 - Custom Replay Component](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/02%20Custom%20Replay%20Data/Ex04_CustomReplayComponent.md)
 * [Example 5 - Replay Persistent Data](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/02%20Custom%20Replay%20Data/Ex05_ReplayPersistentData.md)
 
-#Replay Storage
+# Replay Storage
+
+This section contains additional samples relating specifically to replay storage and how they can be used in more advanced use cases.
 
 * [Example 1 - Check Replay File](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/03%20Replay%20Storage/Ex01_CheckReplayFile.md)
 * [Example 2 - Preload Replay File](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/03%20Replay%20Storage/Ex02_PreloadReplayFile.md)
@@ -44,6 +51,8 @@ This section covers the basics to get you quickly up and running with Ultimate R
 * [Example 6 - Save Memory To File Async](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/03%20Replay%20Storage/Ex06_SaveMemoryToFileAsync.md)
 
 # Advanced
+
+This section covers some more advanced topics that most users will not need to make use of, but may still be useful to more development oriented users.
 
 * [Example 1 - Custom Pooling](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/04%20Advanced/Ex01_CustomPooling.md)
 * [Example 2 - Asset Bundle Replay Prefabs](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/04%20Advanced/Ex02_AssetBundleReplayPrefabs.md)
