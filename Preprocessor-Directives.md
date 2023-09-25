@@ -6,6 +6,7 @@
 * **ULTIMATEREPLAY_DEV** - Used to enable features to aid with development of Ultimate Replay. Not recommended for most users.  <br><br>
 
 
+* **ULTIMATEREPLAY_DISABLE_THREADING** - Disable threading when streaming from file or IO stream. Enabled by default on WebGL (3.0.2 - newer)
 * **ULTIMATEREPLAY_DISABLE_UNITYPOOL** - Disable the built-in Unity pool implementation and fall back to default instantiate/destroy behaviour. Not required to implement other pooling solutions but included in order to unofficially support older Unity versions where `UnityEngine.Pool` namespace was not available.
 * **ULTIMATERPLAY_DISABLE_BSON** - Disable the built-in bson implementation which uses depreciated bson api. Usage of the depreciated api could cause compiler errors in strict compile environments, so this option can strip out the bson implementation to avoid issues.
 * **ULTIMATEREPLAY_DISABLE_MIRROR** - When installed in a project with Mirror networking, ReplayBehaviour will automatically derive from NetworkBehaviour which may be undesirable in some cases. Use this option to prevent that behaviour. Ultimate Replay will stil be usable in conjunction with Mirror with this option enabled.
