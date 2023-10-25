@@ -47,3 +47,5 @@ The following playback related methods/properties have been moved and should now
 * `ReplayManager.[Set/Get]PlaybackDirection(ReplayHandle, PlaybackDirection)` (2.0, Moved)  &rarr;  `playback.PlaybackDirection` (3.0, Moved to property)
 * `ReplayManager.SetPlaybackEndRestoreSceneMode(ReplayHandle, bool)` (2.0, Moved)  &rarr;  `playback.EndBehaviour` (3.0, Moved to property)
 * `ReplayManager.[Add/Remove]PlaybackEndListener(ReplayHandle, Action)` (2.0, Moved)  &rarr;  `playback.OnPlaybackEnd.[Add/Remove]Listener(Action)` (3.0, Moved to Unity event)
+* `ReplayManager.GetReplayStorageTarget(ReplayHandle)` (2.0, Moved)  &rarr;  `playback.Storage` (3.0, Moved to property)
+* `ReplayManager.GetReplayScene(ReplayHandle)` (2.0, Moved)  &rarr;  `playback.Scene` (3.0, Moved to property)
