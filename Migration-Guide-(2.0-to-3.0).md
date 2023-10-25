@@ -87,4 +87,6 @@ playbackOp.SeekPlayback(5f);
 
 You can see from the above examples that version 3.0 no longer uses ReplayHandle's but instead uses replay operations which we think is more intuitive and easier for beginners to understand. Similarly to the above, all other record and replay operations that you would expect such as `pause, resume, playback time, playback timescale`, and more can be accessed via the `ReplayRecordOperation` and `ReplayPlaybackOperation` objects respectivley.
 
+For further information on changes to API's, continue with the [API Migration Guide](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/wiki/Migration-Guide-API-(2.0-%E2%80%90-3.0))
+
 For further code examples check out the [getting started](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/wiki/Getting-Started) section
