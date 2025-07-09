@@ -30,6 +30,7 @@ Here you can find some useful examples to cover certain cases that many users ma
 * [Example 5 - Keep Script Enabled](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/afafd57a5632915c5970499d57afdf0f54e6859e/Samples/Code%20Examples/01%20Useful%20Samples/Ex05_ReplayKeepScriptEnabled.md)
 * [Example 6 - Continue Gameplay From Replay](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/main/Samples/Code%20Examples/01%20Useful%20Samples/Ex06_ContinueGameplayFromReplay.md)
 * [Example 7 - Replay Dynamically Created Object](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/main/Samples/Code%20Examples/01%20Useful%20Samples/Ex07_ReplayDynamicallyCreatedObject.md)
+* [Example 8 - Replay Scene](https://github.com/TrivialInteractive/Ultimate-Replay-3.0-Samples/blob/main/Samples/Code%20Examples/01%20Useful%20Samples/Ex08_ReplayScene.md)
 
 # Custom Replay Data
 
